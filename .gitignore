@@ -1,0 +1,8 @@
+x64/
+Debug/
+Release/
+*.obj
+*.res
+*.pdb
+*.user
+*.suo
